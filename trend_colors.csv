@@ -1,0 +1,121 @@
+﻿year,season,color_name,color_code,category,popularity,brand,material,style,price_range
+2020,spring,クラシックブルー,#0F4C81,ニュートラル,95,Comme des Garçons,ナイロン,ストリート,high
+2020,spring,ピーチエコー,#F7CAC9,パステル,88,Hermès,フリース,ボヘミアン,high
+2020,spring,ミントグリーン,#98D8C8,パステル,82,Calvin Klein,シルク,エレガント,high
+2020,spring,コーラルピンク,#FF6F61,ビビッド,90,Stussy,シルク,フォーマル,mid
+2020,spring,バターカップ,#FED766,パステル,75,ZARA,コットン,カジュアル,low
+2020,summer,サンフラワー,#F4D03F,ビビッド,85,Prada,スエード,ミニマル,high
+2020,summer,アクアブルー,#7FCDCD,パステル,92,UNIQLO,ウール,ビジネス,low
+2020,summer,ホワイトサンド,#F5F5DC,ニュートラル,78,Off-White,フリース,スポーツ,mid
+2020,summer,ラベンダー,#B19CD9,パステル,87,Hermès,リネン,カジュアル,mid
+2020,summer,トロピカルグリーン,#00B388,ビビッド,80,MUJI,コットン,カジュアル,low
+2020,autumn,バーントオレンジ,#CC5500,アース,89,ZARA,デニム,カジュアル,low
+2020,autumn,マスタードイエロー,#FFDB58,アース,84,Burberry,ジャージ,カジュアル,high
+2020,autumn,フォレストグリーン,#228B22,アース,81,Off-White,レザー,エレガント,high
+2020,autumn,ワインレッド,#722F37,アース,93,MUJI,コットン,カジュアル,low
+2020,autumn,チョコレートブラウン,#7B3F00,アース,76,Supreme,レザー,フォーマル,mid
+2020,winter,ネイビーブルー,#000080,ニュートラル,91,Off-White,コットン,ビジネス,mid
+2020,winter,シルバーグレー,#C0C0C0,ニュートラル,83,Louis Vuitton,レザー,フォーマル,mid
+2020,winter,ディープパープル,#673AB7,ビビッド,79,Off-White,カシミア,ビジネス,mid
+2020,winter,エメラルドグリーン,#50C878,ビビッド,86,Prada,コットン,ストリート,high
+2020,winter,クリムゾンレッド,#DC143C,ビビッド,88,Louis Vuitton,リネン,カジュアル,mid
+2021,spring,イルミネイティング,#F5DF4D,ビビッド,96,adidas,ナイロン,スポーツ,mid
+2021,spring,アルティメットグレー,#939597,ニュートラル,94,Chanel,ウール,ミニマル,mid
+2021,spring,ピンクラベンダー,#DBB2D1,パステル,89,Supreme,シルク,エレガント,high
+2021,spring,スカイブルー,#87CEEB,パステル,85,MUJI,スエード,ミニマル,low
+2021,spring,ピスタチオグリーン,#93C572,パステル,80,BAPE,シルク,エレガント,mid
+2021,summer,ターコイズ,#40E0D0,ビビッド,91,GU,ジャージ,ストリート,low
+2021,summer,コーラルオレンジ,#FF7F50,ビビッド,87,Ralph Lauren,ジャージ,スポーツ,high
+2021,summer,レモンシフォン,#FFFACD,パステル,82,MUJI,フリース,モード,low
+2021,summer,ローズピンク,#FF66B2,ビビッド,88,Calvin Klein,フリース,カジュアル,high
+2021,summer,ミントクリーム,#F5FFFA,パステル,79,Comme des Garçons,カシミア,エレガント,high
+2021,autumn,テラコッタ,#E2725B,アース,92,Hermès,コットン,ビジネス,high
+2021,autumn,オリーブグリーン,#808000,アース,86,Off-White,コットン,エレガント,high
+2021,autumn,キャラメルブラウン,#C68E17,アース,84,Stussy,サテン,ビジネス,mid
+2021,autumn,バーガンディ,#800020,アース,90,Ralph Lauren,カシミア,ビジネス,high
+2021,autumn,ゴールデンイエロー,#FFD700,ビビッド,81,Dior,ポリエステル,ストリート,mid
+2021,winter,ミッドナイトブルー,#191970,ニュートラル,89,Louis Vuitton,コットン,ビジネス,mid
+2021,winter,プラチナグレー,#E5E4E2,ニュートラル,85,Chanel,コットン,ビジネス,high
+2021,winter,ロイヤルパープル,#7851A9,ビビッド,83,Stussy,デニム,ストリート,high
+2021,winter,ディープティール,#014D4E,アース,87,Hermès,コットン,ビジネス,high
+2021,winter,ルビーレッド,#9B111E,ビビッド,91,Hermès,フリース,スポーツ,mid
+2022,spring,ベリーペリ,#6667AB,ビビッド,97,Supreme,ナイロン,ストリート,high
+2022,spring,ピーチファズ,#FFE5B4,パステル,90,Gucci,リネン,カジュアル,mid
+2022,spring,セージグリーン,#9CAF88,パステル,86,Supreme,ジャージ,ミニマル,mid
+2022,spring,ライラック,#C8A2C8,パステル,88,Balenciaga,ウール,フォーマル,high
+2022,spring,ベビーブルー,#89CFF0,パステル,84,Off-White,シルク,エレガント,high
+2022,summer,ヴァイブラントコーラル,#FF5F6D,ビビッド,93,UNIQLO,ナイロン,ストリート,low
+2022,summer,サマースカイ,#4EC0E3,ビビッド,89,Gucci,ジャージ,ストリート,mid
+2022,summer,クリーミーホワイト,#FFFDD0,ニュートラル,81,Chanel,シルク,フォーマル,high
+2022,summer,マンゴーオレンジ,#FFA500,ビビッド,85,ZARA,デニム,ストリート,low
+2022,summer,ソフトピンク,#FFB6C1,パステル,87,UNIQLO,フリース,カジュアル,low
+2022,autumn,パンプキンオレンジ,#FF7518,アース,91,Gucci,レザー,フォーマル,high
+2022,autumn,モスグリーン,#8A9A5B,アース,87,Supreme,コットン,エレガント,mid
+2022,autumn,ラストブラウン,#B7410E,アース,83,Chanel,コットン,フォーマル,mid
+2022,autumn,プラムパープル,#8E4585,アース,89,adidas,コットン,ビジネス,low
+2022,autumn,ハーベストゴールド,#DA9100,アース,85,Louis Vuitton,ジャージ,ストリート,mid
+2022,winter,インディゴブルー,#4B0082,ニュートラル,90,Ralph Lauren,シルク,ビジネス,high
+2022,winter,チャコールグレー,#36454F,ニュートラル,86,BAPE,スエード,ミニマル,mid
+2022,winter,オーキッドパープル,#DA70D6,ビビッド,84,Stussy,ナイロン,ストリート,mid
+2022,winter,ジェイドグリーン,#00A86B,ビビッド,88,GAP,コットン,ストリート,low
+2022,winter,スカーレット,#FF2400,ビビッド,92,Supreme,フリース,ヴィンテージ,mid
+2023,spring,ビバマゼンタ,#BE3455,ビビッド,98,Prada,ナイロン,スポーツ,high
+2023,spring,ブラッシュピンク,#FFC0CB,パステル,91,GU,コットン,カジュアル,low
+2023,spring,シーフォームグリーン,#93E9BE,パステル,87,Gucci,ウール,フォーマル,high
+2023,spring,パウダーブルー,#B0E0E6,パステル,85,Dior,コットン,カジュアル,mid
+2023,spring,アプリコット,#FBCEB1,パステル,83,BAPE,ウール,エレガント,high
+2023,summer,エレクトリックブルー,#7DF9FF,ビビッド,94,Burberry,ジャージ,ストリート,high
+2023,summer,フューシャピンク,#FF00FF,ビビッド,90,NIKE,ポリエステル,ストリート,low
+2023,summer,サニーイエロー,#FFFD37,ビビッド,86,Stussy,ジャージ,ストリート,mid
+2023,summer,アイボリー,#FFFFF0,ニュートラル,82,Hermès,カシミア,ビジネス,mid
+2023,summer,ライムグリーン,#32CD32,ビビッド,88,ZARA,デニム,カジュアル,low
+2023,autumn,シナモンブラウン,#D2691E,アース,92,Supreme,レザー,ビジネス,mid
+2023,autumn,セピアブラウン,#704214,アース,88,Louis Vuitton,ジャージ,カジュアル,high
+2023,autumn,フォグブルー,#6B8E23,アース,84,Prada,リネン,カジュアル,high
+2023,autumn,マルーン,#800000,アース,90,Supreme,レザー,ビジネス,mid
+2023,autumn,アンバーゴールド,#FFBF00,アース,86,BAPE,ジャージ,カジュアル,high
+2023,winter,サファイアブルー,#0F52BA,ビビッド,91,Calvin Klein,ジャージ,ボヘミアン,high
+2023,winter,スレートグレー,#708090,ニュートラル,87,Prada,シルク,フォーマル,high
+2023,winter,アメジストパープル,#9966CC,ビビッド,85,ZARA,フリース,カジュアル,low
+2023,winter,ハンターグリーン,#355E3B,アース,89,adidas,カシミア,ビジネス,low
+2023,winter,チェリーレッド,#DE3163,ビビッド,93,Gucci,ジャージ,カジュアル,mid
+2024,spring,ピーチファズ,#FFBE98,パステル,99,Dior,シルク,エレガント,mid
+2024,spring,ペールドッグウッド,#FADADD,パステル,92,BAPE,レザー,モード,high
+2024,spring,ミスティグリーン,#C1E1C1,パステル,88,Calvin Klein,デニム,ストリート,high
+2024,spring,パールブルー,#AFDBF5,パステル,86,Gucci,レザー,エレガント,high
+2024,spring,バニラクリーム,#F3E5AB,パステル,84,BAPE,ジャージ,ミニマル,mid
+2024,summer,ヴァイブラントシアン,#00FFFF,ビビッド,95,adidas,ナイロン,スポーツ,low
+2024,summer,トロピカルオレンジ,#FF8243,ビビッド,91,Louis Vuitton,コットン,カジュアル,mid
+2024,summer,ブライトイエロー,#FFEA00,ビビッド,87,Louis Vuitton,フリース,スポーツ,high
+2024,summer,オフホワイト,#FAF9F6,ニュートラル,83,Supreme,カシミア,ビジネス,high
+2024,summer,ウォーターメロンピンク,#FC6C85,ビビッド,89,GAP,ジャージ,カジュアル,low
+2024,autumn,オータムブラウン,#A0522D,アース,93,Stussy,フリース,ボヘミアン,high
+2024,autumn,サンドベージュ,#C2B280,アース,89,NIKE,コットン,カジュアル,mid
+2024,autumn,クレイオレンジ,#E97451,アース,85,Louis Vuitton,コットン,ビジネス,mid
+2024,autumn,ダスティローズ,#C08081,アース,91,Ralph Lauren,レザー,エレガント,high
+2024,autumn,カーキグリーン,#C3B091,アース,87,Prada,コットン,ストリート,high
+2024,winter,コバルトブルー,#0047AB,ビビッド,92,Chanel,ジャージ,スポーツ,mid
+2024,winter,スチールグレー,#71797E,ニュートラル,88,Prada,ウール,フォーマル,mid
+2024,winter,グレープパープル,#6F2DA8,ビビッド,86,Ralph Lauren,コットン,カジュアル,high
+2024,winter,エバーグリーン,#0F4D3B,アース,90,Supreme,カシミア,フォーマル,high
+2024,winter,ポインセチアレッド,#E03C31,ビビッド,94,Louis Vuitton,コットン,カジュアル,mid
+2025,spring,モカムース,#A88359,アース,100,Chanel,ジャージ,ボヘミアン,high
+2025,spring,チェリーブロッサム,#FFB7C5,パステル,93,Comme des Garçons,スエード,モード,high
+2025,spring,ティーグリーン,#D0F0C0,パステル,89,H&M,デニム,ストリート,low
+2025,spring,セレニティブルー,#B9D9EB,パステル,87,H&M,コットン,カジュアル,low
+2025,spring,ハニークリーム,#FFEFD5,パステル,85,Stussy,ジャージ,カジュアル,high
+2025,summer,オーシャンブルー,#4F86F7,ビビッド,96,GU,ジャージ,カジュアル,low
+2025,summer,サンセットオレンジ,#FD5E53,ビビッド,92,UNIQLO,ジャージ,カジュアル,low
+2025,summer,シトラスイエロー,#FFD300,ビビッド,88,Supreme,ナイロン,ストリート,high
+2025,summer,リネンホワイト,#FAF0E6,ニュートラル,84,Louis Vuitton,サテン,フォーマル,mid
+2025,summer,フラミンゴピンク,#FC8EAC,ビビッド,90,Chanel,フリース,カジュアル,mid
+2025,autumn,チェスナットブラウン,#954535,アース,94,Louis Vuitton,コットン,ビジネス,high
+2025,autumn,キャメルベージュ,#C19A6B,アース,90,Balenciaga,レザー,ビジネス,high
+2025,autumn,アースオレンジ,#E27149,アース,86,Louis Vuitton,フリース,カジュアル,mid
+2025,autumn,ローズウッド,#65000B,アース,92,Louis Vuitton,サテン,ビジネス,high
+2025,autumn,アーミーグリーン,#4B5320,アース,88,Calvin Klein,カシミア,ビジネス,high
+2025,winter,ディープオーシャン,#003B5C,ニュートラル,93,Off-White,カシミア,エレガント,mid
+2025,winter,ストームグレー,#6D7278,ニュートラル,89,BAPE,ジャージ,ヴィンテージ,mid
+2025,winter,ロイヤルプラム,#8E4585,ビビッド,87,NIKE,ナイロン,ストリート,low
+2025,winter,パインフォレスト,#01796F,アース,91,Chanel,ナイロン,スポーツ,mid
+2025,winter,バーガンディレッド,#800020,ビビッド,95,Dior,ジャージ,スポーツ,high

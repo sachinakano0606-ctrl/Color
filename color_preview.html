@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ファッショントレンドカラープレビュー 2020-2025</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+
+        .filters {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .filter-group label {
+            font-size: 0.9em;
+            color: #666;
+            font-weight: 600;
+        }
+
+        select {
+            padding: 10px 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1em;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        select:hover {
+            border-color: #667eea;
+        }
+
+        select:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .year-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .year-tab {
+            padding: 12px 24px;
+            background: #f0f0f0;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .year-tab:hover {
+            background: #e0e0e0;
+            transform: translateY(-2px);
+        }
+
+        .year-tab.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .season-section {
+            margin-bottom: 40px;
+        }
+
+        .season-title {
+            font-size: 1.8em;
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .season-icon {
+            font-size: 1.2em;
+        }
+
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .color-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .color-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .color-preview {
+            height: 150px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .color-preview::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.1) 100%);
+        }
+
+        .color-info {
+            padding: 20px;
+        }
+
+        .color-name {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .color-code {
+            font-family: 'Courier New', monospace;
+            font-size: 1.1em;
+            color: #667eea;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .color-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            font-size: 0.9em;
+        }
+
+        .detail-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .detail-label {
+            color: #999;
+            font-size: 0.85em;
+            margin-bottom: 2px;
+        }
+
+        .detail-value {
+            color: #333;
+            font-weight: 600;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        .badge.category {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        .badge.price-low {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+
+        .badge.price-mid {
+            background: #fff3e0;
+            color: #ef6c00;
+        }
+
+        .badge.price-high {
+            background: #fce4ec;
+            color: #c2185b;
+        }
+
+        .popularity-bar {
+            width: 100%;
+            height: 6px;
+            background: #f0f0f0;
+            border-radius: 3px;
+            overflow: hidden;
+            margin-top: 8px;
+        }
+
+        .popularity-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            border-radius: 3px;
+            transition: width 0.5s ease;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 60px 20px;
+            color: #999;
+            font-size: 1.2em;
+        }
+
+        .stats {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 15px;
+            text-align: center;
+            min-width: 150px;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            .color-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .filters {
+                flex-direction: column;
+            }
+
+            .filter-group {
+                width: 100%;
+            }
+
+            select {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 ファッショントレンドカラー</h1>
+        <p class="subtitle">2020年〜2025年のトレンドカラーデータベース</p>
+
+        <div class="stats" id="stats"></div>
+
+        <div class="filters">
+            <div class="filter-group">
+                <label>カテゴリ</label>
+                <select id="categoryFilter">
+                    <option value="">すべて</option>
+                    <option value="パステル">パステル</option>
+                    <option value="ビビッド">ビビッド</option>
+                    <option value="アース">アース</option>
+                    <option value="ニュートラル">ニュートラル</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>スタイル</label>
+                <select id="styleFilter">
+                    <option value="">すべて</option>
+                    <option value="カジュアル">カジュアル</option>
+                    <option value="フォーマル">フォーマル</option>
+                    <option value="ストリート">ストリート</option>
+                    <option value="スポーツ">スポーツ</option>
+                    <option value="ビジネス">ビジネス</option>
+                    <option value="エレガント">エレガント</option>
+                    <option value="ボヘミアン">ボヘミアン</option>
+                    <option value="ミニマル">ミニマル</option>
+                    <option value="ヴィンテージ">ヴィンテージ</option>
+                    <option value="モード">モード</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>価格帯</label>
+                <select id="priceFilter">
+                    <option value="">すべて</option>
+                    <option value="low">Low</option>
+                    <option value="mid">Mid</option>
+                    <option value="high">High</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>素材</label>
+                <select id="materialFilter">
+                    <option value="">すべて</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="year-tabs" id="yearTabs"></div>
+
+        <div id="colorDisplay"></div>
+    </div>
+
+    <script>
+        let allData = [];
+        let currentYear = 'all';
+
+        const seasonIcons = {
+            'spring': '🌸',
+            'summer': '☀️',
+            'autumn': '🍂',
+            'winter': '❄️'
+        };
+
+        const seasonNames = {
+            'spring': '春',
+            'summer': '夏',
+            'autumn': '秋',
+            'winter': '冬'
+        };
+
+        // JSONデータを読み込む
+        fetch('trend_colors.json')
+            .then(response => response.json())
+            .then(data => {
+                allData = data;
+                initializeFilters();
+                createYearTabs();
+                updateStats();
+                displayColors();
+            })
+            .catch(error => {
+                console.error('Error loading data:', error);
+                document.getElementById('colorDisplay').innerHTML =
+                    '<div class="no-results">データの読み込みに失敗しました</div>';
+            });
+
+        function initializeFilters() {
+            // 素材フィルターの選択肢を動的に生成
+            const materials = [...new Set(allData.map(item => item.material))].sort();
+            const materialFilter = document.getElementById('materialFilter');
+            materials.forEach(material => {
+                const option = document.createElement('option');
+                option.value = material;
+                option.textContent = material;
+                materialFilter.appendChild(option);
+            });
+
+            // フィルター変更時のイベントリスナー
+            document.getElementById('categoryFilter').addEventListener('change', displayColors);
+            document.getElementById('styleFilter').addEventListener('change', displayColors);
+            document.getElementById('priceFilter').addEventListener('change', displayColors);
+            document.getElementById('materialFilter').addEventListener('change', displayColors);
+        }
+
+        function createYearTabs() {
+            const years = ['all', ...new Set(allData.map(item => item.year))].sort();
+            const tabsContainer = document.getElementById('yearTabs');
+
+            years.forEach(year => {
+                const tab = document.createElement('button');
+                tab.className = 'year-tab' + (year === 'all' ? ' active' : '');
+                tab.textContent = year === 'all' ? 'すべての年' : `${year}年`;
+                tab.addEventListener('click', () => {
+                    currentYear = year;
+                    document.querySelectorAll('.year-tab').forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+                    updateStats();
+                    displayColors();
+                });
+                tabsContainer.appendChild(tab);
+            });
+        }
+
+        function updateStats() {
+            const filteredData = currentYear === 'all'
+                ? allData
+                : allData.filter(item => item.year == currentYear);
+
+            const avgPopularity = Math.round(
+                filteredData.reduce((sum, item) => sum + item.popularity, 0) / filteredData.length
+            );
+
+            const uniqueBrands = new Set(filteredData.map(item => item.brand)).size;
+
+            const statsHTML = `
+                <div class="stat-card">
+                    <div class="stat-number">${filteredData.length}</div>
+                    <div class="stat-label">カラー数</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">${avgPopularity}</div>
+                    <div class="stat-label">平均人気度</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">${uniqueBrands}</div>
+                    <div class="stat-label">ブランド数</div>
+                </div>
+            `;
+
+            document.getElementById('stats').innerHTML = statsHTML;
+        }
+
+        function displayColors() {
+            const categoryFilter = document.getElementById('categoryFilter').value;
+            const styleFilter = document.getElementById('styleFilter').value;
+            const priceFilter = document.getElementById('priceFilter').value;
+            const materialFilter = document.getElementById('materialFilter').value;
+
+            let filteredData = allData;
+
+            if (currentYear !== 'all') {
+                filteredData = filteredData.filter(item => item.year == currentYear);
+            }
+
+            if (categoryFilter) {
+                filteredData = filteredData.filter(item => item.category === categoryFilter);
+            }
+
+            if (styleFilter) {
+                filteredData = filteredData.filter(item => item.style === styleFilter);
+            }
+
+            if (priceFilter) {
+                filteredData = filteredData.filter(item => item.price_range === priceFilter);
+            }
+
+            if (materialFilter) {
+                filteredData = filteredData.filter(item => item.material === materialFilter);
+            }
+
+            if (filteredData.length === 0) {
+                document.getElementById('colorDisplay').innerHTML =
+                    '<div class="no-results">該当するカラーが見つかりませんでした</div>';
+                return;
+            }
+
+            // 季節ごとにグループ化
+            const seasons = ['spring', 'summer', 'autumn', 'winter'];
+            let html = '';
+
+            seasons.forEach(season => {
+                const seasonData = filteredData.filter(item => item.season === season);
+
+                if (seasonData.length > 0) {
+                    html += `
+                        <div class="season-section">
+                            <h2 class="season-title">
+                                <span class="season-icon">${seasonIcons[season]}</span>
+                                ${seasonNames[season]}
+                            </h2>
+                            <div class="color-grid">
+                    `;
+
+                    seasonData.forEach(color => {
+                        html += createColorCard(color);
+                    });
+
+                    html += `
+                            </div>
+                        </div>
+                    `;
+                }
+            });
+
+            document.getElementById('colorDisplay').innerHTML = html;
+        }
+
+        function createColorCard(color) {
+            const priceClass = `price-${color.price_range}`;
+            const priceLabel = {
+                'low': 'Low',
+                'mid': 'Mid',
+                'high': 'High'
+            }[color.price_range];
+
+            return `
+                <div class="color-card">
+                    <div class="color-preview" style="background-color: ${color.color_code}"></div>
+                    <div class="color-info">
+                        <div class="color-name">${color.color_name}</div>
+                        <div class="color-code">${color.color_code}</div>
+
+                        <div class="color-details">
+                            <div class="detail-item">
+                                <span class="detail-label">ブランド</span>
+                                <span class="detail-value">${color.brand}</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">素材</span>
+                                <span class="detail-value">${color.material}</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">スタイル</span>
+                                <span class="detail-value">${color.style}</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">人気度</span>
+                                <span class="detail-value">${color.popularity}</span>
+                            </div>
+                        </div>
+
+                        <div class="popularity-bar">
+                            <div class="popularity-fill" style="width: ${color.popularity}%"></div>
+                        </div>
+
+                        <div>
+                            <span class="badge category">${color.category}</span>
+                            <span class="badge ${priceClass}">${priceLabel}</span>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>
